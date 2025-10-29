@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Scoreboard</title>
+</head>
+<body>
+    
+    <div class="container">
+        <div>
+            <h3>HOME</h3>
+
+            <div class="point">
+                <p class="score" id="homescr">0</p>
+            </div>
+
+            <div class="scorer">
+                <button class="add" onclick="add1()" id="plus1">+1</button>
+                <button class="add" onclick="add2()" id="plus2">+2</button>
+                <button class="add" onclick="add3()" id="plus3">+3</button>
+            </div>
+            <div class="minusbtn">
+                <button class="minus" onclick="sub1()" id="minus1">-1</button>
+            </div>
+        </div>
+        <div>
+            <h3>GUEST</h3>
+            <div class="point">
+                <p class="score" id="guestscr">0</p>
+            </div>
+
+            <div class="scorer">
+                <button class="add" onclick="gadd1()" id="plus1">+1</button>
+                <button class="add" onclick="gadd2()" id="plus2">+2</button>
+                <button class="add" onclick="gadd3()" id="plus3">+3</button>
+            </div>
+            <div class="minusbtn">
+                <button class="minus" onclick="gsub1()" id="minus1">-1</button>
+            </div>
+        </div>
+    </div>
+
+
+<script src="index.js"></script>
+</body>
+</html>
